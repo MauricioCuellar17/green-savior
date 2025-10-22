@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Savior♻ - Simulador</title>
+    <link rel="stylesheet" href="stilo simu.css">
+</head>
+<body>
+   <div class="container">
+        <!-- Botón para volver a la página web -->
+        <div class="nav-buttons">
+            <button class="btn btn-volver" id="volver-web">
+                🏠 Volver a la Página Web
+            </button>
+        </div>
+    <div class="container">
+        <h1>Green Savior♻ - Simulador Ambiental</h1>
+        
+        <!-- Selección de Personajes -->
+        <section id="seleccion-personajes">
+            <div class="texto-centrado">
+                <h2>Elige tu personaje</h2>
+                <p>Cada personaje tiene un juego diferente relacionado con el medio ambiente</p>
+            </div>
+            
+            <div class="personajes">
+                <!-- Personaje Sebastián -->
+                <div class="personaje" data-personaje="sebastian">
+                    <div class="personaje-imagen-container">
+                        <img src="img/KAI.gif" alt="Sebastián - Experto en preguntas" class="personaje-imagen" onerror="this.style.display='none'">
+                       
+                    </div>
+                    <h3>Sebastián</h3>
+                    <p>Juego de preguntas y respuestas</p>
+                    <p class="btn" style="margin-top: 1rem;">Seleccionar</p>
+                </div>
+                
+                <!-- Personaje María -->
+                <div class="personaje" data-personaje="maria">
+                    <div class="personaje-imagen-container">
+                        <img src="img/LUCIA.gif" alt="María - Buscadora de palabras" class="personaje-imagen" onerror="this.style.display='none'">
+                        
+                    </div>
+                    <h3>María</h3>
+                    <p>Sopa de letras</p>
+                    <p class="btn" style="margin-top: 1rem;">Seleccionar</p>
+                </div>
+                
+                <!-- Personaje Carlos -->
+                <div class="personaje" data-personaje="carlos">
+                    <div class="personaje-imagen-container">
+                        <img src="img/TOMAS.gif" alt="Carlos - Clasificador ecológico" class="personaje-imagen" onerror="this.style.display='none'">
+                        <div class="personaje-icon"></div>
+                    </div>
+                    <h3>Carlos</h3>
+                    <p>Clasifica de Elementos</p>
+                    <p class="btn" style="margin-top: 1rem;">Seleccionar</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Juego de Sebastián - Preguntas y Respuestas -->
+        <section id="juego-sebastian" class="oculto">
+            <div class="texto-centrado">
+                <h2>Juego de Preguntas y Respuestas</h2>
+                <p>Responde correctamente las preguntas sobre el medio ambiente</p>
+            </div>
+            
+            <div class="juego-container">
+                <div class="progreso">
+                    <div class="puntuacion">Puntuación: <span id="puntuacion">0</span></div>
+                    <div class="pregunta-actual">Pregunta <span id="num-pregunta">1</span> de 8</div>
+                </div>
+                
+                <div class="pregunta-container">
+                    <div class="pregunta" id="pregunta-texto">¿Cuál de estas es una fuente de energía renovable?</div>
+                    
+                    <div class="opciones" id="opciones-container">
+                        <!-- Las opciones se cargarán dinámicamente -->
+                    </div>
+                    
+                    <div class="feedback" id="feedback">
+                        <!-- El feedback se mostrará aquí -->
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Juego de María - Sopa de Letras -->
+        <section id="juego-maria" class="oculto">
+            <div class="texto-centrado">
+                <h2>Sopa de Letras Ambiental</h2>
+                <p>Encuentra las palabras relacionadas con el medio ambiente</p>
+            </div>
+            
+            <div class="juego-container">
+                <div class="progreso">
+                    <div class="puntuacion">Palabras encontradas: <span id="palabras-encontradas">0</span>/8</div>
+                    <div class="tiempo">Tiempo: <span id="tiempo-restante">120</span>s</div>
+                </div>
+                
+                <div class="sopa-letras-container">
+                    <div class="sopa-letras" id="sopa-letras">
+                        <!-- La sopa de letras se generará dinámicamente -->
+                    </div>
+                    
+                    <div class="palabras-lista" id="palabras-lista">
+                        <!-- La lista de palabras se generará dinámicamente -->
+                    </div>
+                </div>
+                
+                <div class="texto-centrado">
+                    <button class="btn" id="reiniciar-sopa">Reiniciar Juego</button>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Juego de Carlos - Clasificación -->
+        <section id="juego-carlos" class="oculto">
+            <div class="texto-centrado">
+                <h2>Clasifica los Elementos</h2>
+                <p>Selecciona los elementos que son beneficiosos para el medio ambiente</p>
+            </div>
+            
+            <div class="juego-container">
+                <div class="progreso">
+                    <div class="puntuacion">Puntuación: <span id="puntuacion-carlos">0</span>/8</div>
+                </div>
+                
+                <div class="elementos-grid" id="elementos-grid">
+                    <!-- Los elementos se cargarán dinámicamente -->
+                </div>
+                
+                <div class="texto-centrado">
+                    <button class="btn" id="verificar-carlos">Verificar Respuestas</button>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Volver a selección -->
+        <div class="texto-centrado">
+            <button class="btn" id="volver-seleccion" style="display: none;">Volver a Selección de Personajes</button>
+        </div>
+    </div>
+
+    <script src="Js simu.js"></script>
+</body>
+</html>
